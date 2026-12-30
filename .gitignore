@@ -1,0 +1,7 @@
+config.yaml
+token.json
+credentials.json
+wa_session.db*
+wa_opted_out_*
+venv/
+__pycache__/

@@ -1,0 +1,5 @@
+google-genai
+PyQt6
+Pillow
+PyYAML
+edge-tts
